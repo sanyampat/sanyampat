@@ -1,18 +1,63 @@
-<div align="center">
+# Sanyam Patwari
 
-<img src="./assets/Futuristic Mirage Developer Portfolio Banner.png" width="100%" alt="Mirage Banner">
+**Systems Programming / Applied ML / Quantitative Computing**
 
-# SANYAM PATWARI
+```text
+$ whoami
 
-### `SOFTWARE ENGINEER // DATA // SECURITY // AI`
+Education   : B.Tech Data Science
+University  : NMIMS MPSTME
+Graduation  : 2028
+Environment : Arch Linux
+Languages   : C++, Python, SQL
+Focus       : High-performance systems
+```
 
-<br>
+I'm a Data Science undergraduate interested in building
+reliable software at the intersection of systems programming,
+machine learning and quantitative finance.
 
-<a href="https://github.com/sanyampat">
-  <img src="https://img.shields.io/badge/GITHUB-0D0D0D?style=for-the-badge&logo=github&logoColor=white">
-</a>
-<a href="https://www.linkedin.com/in/sanyam-patawari-48323227b/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
+My interests include low-level software, numerical computing,
+hardware-software integration and data-driven systems.
 
-<br><br>
+## Selected Engineering Projects
+
+| Project | Description |
+| :--- | :--- |
+| [ReSecureOS](https://github.com/sanyampat/ReSecureOS) | Modular Linux framework for storage inspection, recovery and sanitization using C++ and Python. |
+| [FLOW Studio](https://github.com/sanyampat/FlowStudio) | Peripheral customization, hardware automation and application-specific input profiles. |
+| [CryptoBot](https://github.com/sanyampat/CryptoBot-Open-Source-AI-Quantitative-Trading-Research-Execution-Platform) | Machine learning-based quantitative trading research and execution platform. |
+| [ANALTYKA](https://github.com/sanyampat/ANALTYKA-Quantitative-Trading-Scanner) | Systematic market scanning, signal generation and automated reporting. |
+
+## Technical Stack
+
+**Languages**
+- C++, Python, JavaScript, TypeScript, SQL, Bash
+
+**Systems & Infrastructure**
+- Linux, CMake, Git, Docker, pybind11
+
+**Machine Learning & Numerical Computing**
+- NumPy, Pandas, scikit-learn, LightGBM, XGBoost
+
+**Application Engineering**
+- React, Flask, FastAPI, PostgreSQL, MySQL
+
+## Current Focus
+
+- Modern C++ and systems programming
+- Computer architecture and concurrency
+- Probability, statistics and numerical methods
+- Quantitative development
+- High-performance machine learning infrastructure
+
+## Education
+
+**NMIMS — Mukesh Patel School of Technology
+Management & Engineering**
+
+B.Tech in Data Science | Expected 2028
+
+---
+
+*Building with curiosity. Engineering with discipline.*
