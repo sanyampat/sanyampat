@@ -61,3 +61,6 @@ B.Tech in Data Science | Expected 2028
 ---
 
 *Building with curiosity. Engineering with discipline.*
+
+![Profile Views](https://komarev.com)
+
