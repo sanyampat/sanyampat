@@ -1,4 +1,4 @@
-# Sanyam Patwari
+# Sanyam Patawari
 
 **Systems Programming / Applied ML / Quantitative Computing**
 
